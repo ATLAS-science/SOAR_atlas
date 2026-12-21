@@ -1,0 +1,23 @@
+# One row per programme item of SOAR. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2009	paper	Elements of Self-adaptive Systems - A Decentralized Architectural Perspective	Carlos E. Cuesta#00/3375;María del Pilar Romay#93/6305	dblp:conf/wicsa/CuestaR09
+2009	paper	Improving Architecture-Based Self-adaptation Using Preemption	Rahul Raheja#17/8360;Shang-Wen Cheng#01/4306;David Garlan#01/2201;Bradley R. Schmerl#15/3453	dblp:conf/wicsa/RahejaCGS09
+2009	paper	Weaving the Fabric of the Control Loop through Aspects	Robrecht Haesevoets#98/4916;Eddy Truyen#43/5593;Tom Holvoet#15/6771;Wouter Joosen#13/86	dblp:conf/wicsa/HaesevoetsTHJ09
+2009	paper	Self-organisation for Survival in Complex Computer Architectures	Fiona A. C. Polack#p/FionaPolack	dblp:conf/wicsa/Polack09
+2009	paper	Self-organising Sensors for Wide Area Surveillance Using the Max-sum Algorithm	Alex Rogers#37/4849;Alessandro Farinelli#f/AlessandroFarinelli;Nicholas R. Jennings#j/NicholasRJennings	dblp:conf/wicsa/RogersFJ09
+2009	paper	Multi-policy Optimization in Self-organizing Systems	Ivana Dusparic#77/723;Vinny Cahill#c/VCahill	dblp:conf/wicsa/DusparicC09
+2009	paper	A Bio-inspired Algorithm for Energy Optimization in a Self-organizing Data Center	Donato Barbagallo#34/8359;Elisabetta Di Nitto#76/4635;Daniel J. Dubois#69/7759;Raffaela Mirandola#80/191	dblp:conf/wicsa/BarbagalloNDM09
+2009	paper	Towards a Pervasive Infrastructure for Chemical-Inspired Self-organising Services	Mirko Viroli#v/MirkoViroli;Matteo Casadei#55/6442;Elena Nardini#45/459;Andrea Omicini#o/AndreaOmicini	dblp:conf/wicsa/ViroliCNO09
+2009	paper	Self-adaptive Architectures for Autonomic Computational Science	Shantenu Jha#52/4407;Manish Parashar#p/ManishParashar;Omer F. Rana#r/OmerFRana	dblp:conf/wicsa/JhaPR09
+2009	paper	Modelling the Asynchronous Dynamic Evolution of Architectural Types	Cristóbal Costa Soria#55/3731;Reiko Heckel#78/4883	dblp:conf/wicsa/SoriaH09
+2009	paper	A Self-organizing Architecture for Traffic Management	Rym Zalila-Wenkstern#65/4905;Travis Steel#56/8359;Gary Leask#23/3528	dblp:conf/wicsa/Zalila-WenksternSL09
+2009	paper	On the Modeling, Refinement and Integration of Decentralized Agent Coordination	Jan Sudeikat#58/2103;Wolfgang Renz#23/3149	dblp:conf/wicsa/SudeikatR09
+2009	paper	A Self-organizing Architecture for Pervasive Ecosystems	Cynthia Villalba#25/7636;Marco Mamei#90/6532;Franco Zambonelli#54/3140	dblp:conf/wicsa/VillalbaMZ09
+2010	keynote	Engineering decentralized autonomic computing systems	Jeffrey O. Kephart#10/3207	dblp:conf/icac/Kephart10
+2010	paper	The regularity principle of self-management	Naftaly H. Minsky#m/NaftalyHMinsky	dblp:conf/icac/Minsky10
+2010	paper	Self-management capability requirements with SelfMML & INGENIAS to attain self-organising behaviours	Carlos Rodríguez Fernández#151/5358;Jorge Jesus Gómez-Sanz#69/281	dblp:conf/icac/FernandezG10
+2010	paper	Making control loops explicit when architecting self-adaptive systems	Regina Hebig#63/9280;Holger Giese#13/1348;Basil Becker#35/6417	dblp:conf/icac/HebigGB10
+2010	paper	P2P VoD using the self-organizing gradient overlay network	Gautier Berthou#138/8042;Jim Dowling#d/JimDowling	dblp:conf/icac/BerthouD10
+2010	paper	Adapting environment-mediated self-organizing emergent systems by exception rules	Holger Kasinger#66/5466;Bernhard Bauer#b/BernhardBauer;Jörg Denzinger#d/JDenzinger;Tom Holvoet#15/6771	dblp:conf/icac/KasingerBDH10
+2010	paper	Using chemical reactions to model service composition	Claudia Di Napoli#00/5861;Maurizio Giordano#76/6246;Zsolt Németh#74/2918;Nicola Tonellotto#44/5123	dblp:conf/icac/NapoliGNT10
+2010	paper	Organic computing in off-highway machines	Micaela Wuensche#01/4664;Sanaz Mostaghim#98/6780;Hartmut Schmeck#s/HartmutSchmeck;Timo Kautzmann#44/10941;Marcus Geimer#23/10941	dblp:conf/icac/WuenscheMSKG10

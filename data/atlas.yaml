@@ -1,0 +1,21 @@
+# Settings of the SOAR atlas. Read by tools/build_atlas.py.
+id: soar
+short: "SOAR"
+name: "International Workshop on Self-Organizing Architectures"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SOAR_atlas
+site: https://zebozebo702.github.io/SOAR_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at SOAR, the International Workshop on Self-Organizing Architectures:
+  a workshop on the structure of software that organizes itself. It met twice: in 2009 with the software architecture conferences WICSA/ECSA in Cambridge and in 2010 with ICAC in Washington.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.
