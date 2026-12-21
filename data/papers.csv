@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,programme
+1,2009,paper,Elements of Self-adaptive Systems - A Decentralized Architectural Perspective,Carlos E. Cuesta; María del Pilar Romay,,soar2009.txt
+1,2009,paper,Improving Architecture-Based Self-adaptation Using Preemption,Rahul Raheja; Shang-Wen Cheng; David Garlan; Bradley R. Schmerl,,soar2009.txt
+1,2009,paper,Weaving the Fabric of the Control Loop through Aspects,Robrecht Haesevoets; Eddy Truyen; Tom Holvoet; Wouter Joosen,,soar2009.txt
+1,2009,paper,Self-organisation for Survival in Complex Computer Architectures,Fiona A. C. Polack,,soar2009.txt
+1,2009,paper,Self-organising Sensors for Wide Area Surveillance Using the Max-sum Algorithm,Alex Rogers; Alessandro Farinelli; Nicholas R. Jennings,,soar2009.txt
+1,2009,paper,Multi-policy Optimization in Self-organizing Systems,Ivana Dusparic; Vinny Cahill,,soar2009.txt
+1,2009,paper,A Bio-inspired Algorithm for Energy Optimization in a Self-organizing Data Center,Donato Barbagallo; Elisabetta Di Nitto; Daniel J. Dubois; Raffaela Mirandola,,soar2009.txt
+1,2009,paper,Towards a Pervasive Infrastructure for Chemical-Inspired Self-organising Services,Mirko Viroli; Matteo Casadei; Elena Nardini; Andrea Omicini,,soar2009.txt
+1,2009,paper,Self-adaptive Architectures for Autonomic Computational Science,Shantenu Jha; Manish Parashar; Omer F. Rana,,soar2009.txt
+1,2009,paper,Modelling the Asynchronous Dynamic Evolution of Architectural Types,Cristóbal Costa Soria; Reiko Heckel,,soar2009.txt
+1,2009,paper,A Self-organizing Architecture for Traffic Management,Rym Zalila-Wenkstern; Travis Steel; Gary Leask,,soar2009.txt
+1,2009,paper,"On the Modeling, Refinement and Integration of Decentralized Agent Coordination",Jan Sudeikat; Wolfgang Renz,,soar2009.txt
+1,2009,paper,A Self-organizing Architecture for Pervasive Ecosystems,Cynthia Villalba; Marco Mamei; Franco Zambonelli,,soar2009.txt
+2,2010,keynote,Engineering decentralized autonomic computing systems,Jeffrey O. Kephart,,soar2010.txt
+2,2010,paper,The regularity principle of self-management,Naftaly H. Minsky,,soar2010.txt
+2,2010,paper,Self-management capability requirements with SelfMML & INGENIAS to attain self-organising behaviours,Carlos Rodríguez Fernández; Jorge Jesus Gómez-Sanz,,soar2010.txt
+2,2010,paper,Making control loops explicit when architecting self-adaptive systems,Regina Hebig; Holger Giese; Basil Becker,,soar2010.txt
+2,2010,paper,P2P VoD using the self-organizing gradient overlay network,Gautier Berthou; Jim Dowling,,soar2010.txt
+2,2010,paper,Adapting environment-mediated self-organizing emergent systems by exception rules,Holger Kasinger; Bernhard Bauer; Jörg Denzinger; Tom Holvoet,,soar2010.txt
+2,2010,paper,Using chemical reactions to model service composition,Claudia Di Napoli; Maurizio Giordano; Zsolt Németh; Nicola Tonellotto,,soar2010.txt
+2,2010,paper,Organic computing in off-highway machines,Micaela Wuensche; Sanaz Mostaghim; Hartmut Schmeck; Timo Kautzmann; Marcus Geimer,,soar2010.txt

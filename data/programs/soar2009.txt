@@ -1,0 +1,17 @@
+# SOAR 2009 (1st SOAR), held with WICSA/ECSA 2009
+# source: dblp (conf/wicsa) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Elements of Self-adaptive Systems - A Decentralized Architectural Perspective | Carlos E. Cuesta {Carlos E. Cuesta Dblpaaxddhf}; María del Pilar Romay {María del Pilar Romay Dblpjdxgdaf}
+Improving Architecture-Based Self-adaptation Using Preemption | Rahul Raheja {Rahul Raheja Dblpbhxidga}; Shang-Wen Cheng {Shang-Wen Cheng Dblpabxedag}; David Garlan {David Garlan Dblpabxccab}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}
+Weaving the Fabric of the Control Loop through Aspects | Robrecht Haesevoets {Robrecht Haesevoets Dblpjixejbg}; Eddy Truyen {Eddy Truyen Dblpedxffjd}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Wouter Joosen {Wouter Joosen Dblpbdxig}
+Self-organisation for Survival in Complex Computer Architectures | Fiona A. C. Polack {Fiona A. C. Polack Dblppxfionapolack}
+Self-organising Sensors for Wide Area Surveillance Using the Max-sum Algorithm | Alex Rogers {Alex Rogers Dblpdhxeiej}; Alessandro Farinelli {Alessandro Farinelli Dblpfxalessandrofarinelli}; Nicholas R. Jennings {Nicholas R. Jennings Dblpjxnicholasrjennings}
+Multi-policy Optimization in Self-organizing Systems | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}; Vinny Cahill {Vinny Cahill Dblpcxvcahill}
+A Bio-inspired Algorithm for Energy Optimization in a Self-organizing Data Center | Donato Barbagallo {Donato Barbagallo Dblpdexidfj}; Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}
+Towards a Pervasive Infrastructure for Chemical-Inspired Self-organising Services | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Matteo Casadei {Matteo Casadei Dblpffxgeec}; Elena Nardini {Elena Nardini Dblpefxefj}; Andrea Omicini {Andrea Omicini Dblpoxandreaomicini}
+Self-adaptive Architectures for Autonomic Computational Science | Shantenu Jha {Shantenu Jha Dblpfcxeeah}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Omer F. Rana {Omer F. Rana Dblprxomerfrana}
+Modelling the Asynchronous Dynamic Evolution of Architectural Types | Cristóbal Costa Soria {Cristóbal Costa Soria Dblpffxdhdb}; Reiko Heckel {Reiko Heckel Dblphixeiid}
+A Self-organizing Architecture for Traffic Management | Rym Zalila-Wenkstern {Rym Zalila-Wenkstern Dblpgfxejaf}; Travis Steel {Travis Steel Dblpfgxidfj}; Gary Leask {Gary Leask Dblpcdxdfci}
+On the Modeling, Refinement and Integration of Decentralized Agent Coordination | Jan Sudeikat {Jan Sudeikat Dblpfixcbad}; Wolfgang Renz {Wolfgang Renz Dblpcdxdbej}
+A Self-organizing Architecture for Pervasive Ecosystems | Cynthia Villalba {Cynthia Villalba Dblpcfxhgdg}; Marco Mamei {Marco Mamei Dblpjaxgfdc}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}

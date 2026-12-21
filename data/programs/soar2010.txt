@@ -1,0 +1,12 @@
+# SOAR 2010 (2nd SOAR), held with ACSOS (ICAC) 2010
+# source: dblp (conf/icac) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Engineering decentralized autonomic computing systems | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+The regularity principle of self-management | Naftaly H. Minsky {Naftaly H. Minsky Dblpmxnaftalyhminsky}
+Self-management capability requirements with SelfMML & INGENIAS to attain self-organising behaviours | Carlos Rodríguez Fernández {Carlos Rodríguez Fernández Dblpbfbxfdfi}; Jorge Jesus Gómez-Sanz {Jorge Jesus Gómez-Sanz Dblpgjxcib}
+Making control loops explicit when architecting self-adaptive systems | Regina Hebig {Regina Hebig Dblpgdxjcia}; Holger Giese {Holger Giese Dblpbdxbdei}; Basil Becker {Basil Becker Dblpdfxgebh}
+P2P VoD using the self-organizing gradient overlay network | Gautier Berthou {Gautier Berthou Dblpbdixiaec}; Jim Dowling {Jim Dowling Dblpdxjimdowling}
+Adapting environment-mediated self-organizing emergent systems by exception rules | Holger Kasinger {Holger Kasinger Dblpggxfegg}; Bernhard Bauer {Bernhard Bauer Dblpbxbernhardbauer}; Jörg Denzinger {Jörg Denzinger Dblpdxjdenzinger}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}
+Using chemical reactions to model service composition | Claudia Di Napoli {Claudia Di Napoli Dblpaaxfigb}; Maurizio Giordano {Maurizio Giordano Dblphgxgceg}; Zsolt Németh {Zsolt Németh Dblphexcjbi}; Nicola Tonellotto {Nicola Tonellotto Dblpeexfbcd}
+Organic computing in off-highway machines | Micaela Wuensche {Micaela Wuensche Dblpabxegge}; Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}; Timo Kautzmann {Timo Kautzmann Dblpeexbajeb}; Marcus Geimer {Marcus Geimer Dblpcdxbajeb}

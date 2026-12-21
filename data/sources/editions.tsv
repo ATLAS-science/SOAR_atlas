@@ -1,0 +1,4 @@
+# One row per edition of SOAR. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2009	1	wicsa	September 14, 2009	Cambridge, United Kingdom	https://doi.org/10.1007/978-3-642-14412-7
+2	2010	2	icac	June 7, 2010	Washington, DC, USA	https://doi.org/10.1145/1809036
