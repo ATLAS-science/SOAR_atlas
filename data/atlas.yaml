@@ -3,8 +3,8 @@ id: soar
 short: "SOAR"
 name: "International Workshop on Self-Organizing Architectures"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SOAR_atlas
-site: https://zebozebo702.github.io/SOAR_atlas/
+repo: https://github.com/ATLAS-science/SOAR_atlas
+site: https://atlas-science.github.io/SOAR_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at SOAR, the International Workshop on Self-Organizing Architectures:
   a workshop on the structure of software that organizes itself. It met twice: in 2009 with the software architecture conferences WICSA/ECSA in Cambridge and in 2010 with ICAC in Washington.

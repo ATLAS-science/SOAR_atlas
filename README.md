@@ -1,6 +1,6 @@
 # SOAR Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SOAR_atlas/**
+**Open the atlas: https://atlas-science.github.io/SOAR_atlas/**
 
 A map of the people of **SOAR, the International Workshop on Self-Organizing Architectures**: a workshop on the structure of software that organizes itself.
 
